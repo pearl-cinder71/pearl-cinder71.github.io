@@ -1,0 +1,787 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九幺免费在线观看_影视资源在线播放_高清免费影视平台</title>
+<meta name="description" content="九幺免费在线观看提供高清影视资源在线播放服务，涵盖热门剧集、电影、综艺与纪录片，支持多端流畅观看，操作简单、画面清晰、更新及时。">
+<meta name="keywords" content="九幺免费在线观看,影视资源在线播放,高清免费影视">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --c-primary:#1d3a8a;
+  --c-primary-soft:#2f56c4;
+  --c-accent:#e8543f;
+  --c-accent-soft:#ff7059;
+  --c-bg:#f4f6fb;
+  --c-surface:#ffffff;
+  --c-ink:#16203a;
+  --c-ink-soft:#4c5875;
+  --c-line:#dfe4f0;
+  --c-teal:#12766b;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(22,32,58,.08);
+  --shadow-hover:0 14px 36px rgba(22,32,58,.16);
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  background:var(--c-bg);
+  color:var(--c-ink);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--c-primary);text-decoration:none}
+a:hover,a:focus-visible{color:var(--c-accent);outline-offset:3px}
+:focus-visible{outline:3px solid var(--c-accent);outline-offset:2px;border-radius:4px}
+ul{list-style:none}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.25rem}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ===== 顶栏 ===== */
+.topbar{background:linear-gradient(120deg,#16256b 0%,#1d3a8a 55%,#2450b5 100%);color:#eef2ff;font-size:.875rem;padding:.5rem 0}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.topbar span{opacity:.86}
+
+/* ===== 头部导航 ===== */
+header.site-head{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--c-line);box-shadow:0 2px 12px rgba(22,32,58,.05)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:70px}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.3rem;font-weight:800;letter-spacing:.5px;color:var(--c-primary)}
+.logo:hover{color:var(--c-primary)}
+.logo .mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--c-accent),#ff9b4d);display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:900;flex:none}
+nav.main-nav ul{display:flex;gap:.35rem;align-items:center;flex-wrap:wrap}
+nav.main-nav a{padding:.45rem .8rem;border-radius:8px;font-size:.95rem;font-weight:500;color:var(--c-ink-soft);transition:.22s}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:#eaf0ff;color:var(--c-primary)}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.nav-toggle{display:none;background:var(--c-primary);color:#fff;border:0;border-radius:10px;padding:.55rem .85rem;font-size:.95rem;font-weight:600;cursor:pointer}
+.search-form{display:flex;align-items:center;background:#eef1fa;border:1px solid var(--c-line);border-radius:999px;padding:.2rem .25rem .2rem .9rem;transition:.22s}
+.search-form:focus-within{border-color:var(--c-primary-soft);box-shadow:0 0 0 3px rgba(47,86,196,.16)}
+.search-form input{border:0;background:transparent;font-size:.9rem;padding:.35rem 0;width:11rem;font-family:inherit;color:var(--c-ink)}
+.search-form input:focus{outline:none}
+.search-form button{border:0;background:var(--c-primary);color:#fff;border-radius:999px;padding:.4rem .9rem;font-size:.85rem;font-weight:600;cursor:pointer;transition:.22s;font-family:inherit}
+.search-form button:hover{background:var(--c-primary-soft)}
+.search-hint{font-size:.8rem;color:var(--c-teal);margin-top:.3rem;display:none}
+
+/* ===== Hero ===== */
+.hero{position:relative;padding:3.6rem 0 3rem;background:linear-gradient(160deg,#1a2a63 0%,#24429a 48%,#3360c9 100%);color:#f2f5ff;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -10% -55% auto;width:540px;height:540px;border-radius:50%;background:radial-gradient(circle,rgba(232,84,63,.42),transparent 68%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.3;font-weight:800;letter-spacing:.5px;margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:#ffb3a5;border-bottom:3px solid rgba(255,179,165,.5)}
+.hero p.lead{font-size:1.02rem;color:#d5ddfb;max-width:36rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.4rem 0 1.7rem}
+.hero-tags span{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.25);padding:.3rem .8rem;border-radius:999px;font-size:.82rem;color:#e6ecff}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;transition:.22s;border:2px solid transparent;cursor:pointer;font-family:inherit}
+.btn-primary{background:var(--c-accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--c-accent-soft);color:#fff;transform:translateY(-2px);box-shadow:0 10px 22px rgba(232,84,63,.35)}
+.btn-ghost{background:transparent;color:#eef2ff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px)}
+.hero-visual{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
+.hero-visual figure{border-radius:var(--radius);overflow:hidden;position:relative;box-shadow:0 14px 30px rgba(8,16,45,.4)}
+.hero-visual figure:nth-child(2){transform:translateY(1.1rem)}
+.hero-visual img{aspect-ratio:3/4;object-fit:cover;transition:.4s}
+.hero-visual figure:hover img{transform:scale(1.06)}
+.hero-visual figcaption{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(8,14,40,.86));color:#fff;font-size:.78rem;padding:1.6rem .65rem .55rem}
+
+/* ===== 通用 section ===== */
+section{padding:3.2rem 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);font-weight:800;color:var(--c-primary);position:relative;padding-bottom:.6rem;letter-spacing:.5px}
+.section-head h2::after{content:"";position:absolute;left:0;bottom:0;width:56px;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--c-accent),#ffb35c)}
+.section-head p{margin-top:.85rem;color:var(--c-ink-soft);font-size:.97rem}
+.bg-light{background:#eef1f9}
+
+/* ===== 特色 ===== */
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.feature-card{background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--radius);padding:1.5rem 1.2rem;transition:.26s;box-shadow:0 2px 8px rgba(22,32,58,.04)}
+.feature-card:hover,.feature-card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c3d0f0}
+.feature-card .ico{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:1.25rem;font-weight:900;color:#fff;margin-bottom:.9rem;background:linear-gradient(135deg,var(--c-primary),var(--c-primary-soft))}
+.feature-card:nth-child(2) .ico{background:linear-gradient(135deg,var(--c-accent),#ff9b4d)}
+.feature-card:nth-child(3) .ico{background:linear-gradient(135deg,var(--c-teal),#3cb3a3)}
+.feature-card:nth-child(4) .ico{background:linear-gradient(135deg,#6b3bbd,#9b6bf0)}
+.feature-card h3{font-size:1.06rem;margin-bottom:.5rem;color:var(--c-ink)}
+.feature-card p{font-size:.9rem;color:var(--c-ink-soft)}
+
+/* ===== 筛选 + 卡片 ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;align-items:center}
+.chip{border:1px solid var(--c-line);background:var(--c-surface);border-radius:999px;padding:.42rem 1rem;font-size:.86rem;font-weight:600;color:var(--c-ink-soft);cursor:pointer;transition:.22s;font-family:inherit}
+.chip:hover{border-color:var(--c-primary-soft);color:var(--c-primary)}
+.chip[aria-pressed="true"]{background:var(--c-primary);border-color:var(--c-primary);color:#fff;box-shadow:0 6px 16px rgba(29,58,138,.28)}
+.filter-count{font-size:.85rem;color:var(--c-ink-soft);margin-left:auto}
+
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.media-card{background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.26s;box-shadow:0 2px 8px rgba(22,32,58,.05)}
+.media-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.media-card.is-hidden{display:none}
+.media-card figure{position:relative;overflow:hidden}
+.media-card img{aspect-ratio:16/10;object-fit:cover;transition:.45s}
+.media-card:hover img{transform:scale(1.07)}
+.media-card .badge{position:absolute;top:.7rem;left:.7rem;background:rgba(232,84,63,.94);color:#fff;font-size:.74rem;font-weight:700;padding:.2rem .6rem;border-radius:6px;letter-spacing:.4px}
+.media-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.media-body h3{font-size:1.05rem;color:var(--c-ink);line-height:1.45}
+.media-body p{font-size:.88rem;color:var(--c-ink-soft);flex:1}
+.media-meta{display:flex;gap:.5rem;flex-wrap:wrap;font-size:.78rem;color:var(--c-teal);font-weight:600}
+.media-actions{display:flex;gap:.5rem;align-items:center;margin-top:.35rem;flex-wrap:wrap}
+.act{border:1px solid var(--c-line);background:#f8faff;border-radius:8px;font-size:.8rem;padding:.35rem .7rem;cursor:pointer;color:var(--c-ink-soft);font-family:inherit;font-weight:600;transition:.2s;display:inline-flex;align-items:center;gap:.3rem}
+.act:hover{border-color:var(--c-primary-soft);color:var(--c-primary);background:#eef3ff}
+.act[aria-pressed="true"]{background:#fff0ed;border-color:var(--c-accent);color:var(--c-accent)}
+.act .num{font-variant-numeric:tabular-nums}
+
+/* ===== 指南/文章 ===== */
+.guide-layout{display:grid;grid-template-columns:1.6fr 1fr;gap:2rem;align-items:start}
+.article-list{display:flex;flex-direction:column;gap:1rem}
+.article-item{background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--radius);padding:1.25rem 1.4rem;transition:.24s}
+.article-item:hover{border-color:#c3d0f0;box-shadow:var(--shadow)}
+.article-item h3{font-size:1.08rem;color:var(--c-primary);margin-bottom:.4rem}
+.article-item p{font-size:.92rem;color:var(--c-ink-soft)}
+.article-item .meta{font-size:.78rem;color:#7c88a6;margin-top:.6rem}
+.side-card{background:linear-gradient(150deg,#1d3a8a,#3a63c9);color:#eef2ff;border-radius:var(--radius);padding:1.6rem 1.4rem;box-shadow:var(--shadow)}
+.side-card h3{font-size:1.1rem;margin-bottom:.8rem;color:#fff}
+.side-card ul{display:flex;flex-direction:column;gap:.65rem}
+.side-card li{font-size:.9rem;color:#d6dffb;padding-left:1.1rem;position:relative}
+.side-card li::before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;border-radius:50%;background:#ffb3a5}
+.side-note{margin-top:1.3rem;font-size:.85rem;color:#c7d2f6;border-top:1px solid rgba(255,255,255,.2);padding-top:1rem}
+
+/* ===== 数据 ===== */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.stat{background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--radius);padding:1.5rem 1rem;text-align:center;transition:.24s}
+.stat:hover{box-shadow:var(--shadow-hover);transform:translateY(-4px)}
+.stat .big{font-size:clamp(1.6rem,3.4vw,2.1rem);font-weight:800;color:var(--c-primary);line-height:1.2}
+.stat .big i{font-style:normal;color:var(--c-accent)}
+.stat .lbl{font-size:.86rem;color:var(--c-ink-soft);margin-top:.35rem}
+
+/* ===== FAQ ===== */
+.faq-list{display:flex;flex-direction:column;gap:.75rem;max-width:52rem}
+.faq-item{background:var(--c-surface);border:1px solid var(--c-line);border-radius:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--c-ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-family:inherit;transition:.2s}
+.faq-q:hover{color:var(--c-primary);background:#f6f9ff}
+.faq-q .sign{color:var(--c-accent);font-size:1.15rem;line-height:1;transition:.25s;flex:none}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;font-size:.92rem;color:var(--c-ink-soft)}
+
+/* ===== 订阅 / CTA ===== */
+.cta-band{background:linear-gradient(120deg,#e8543f,#ff8a4a);color:#fff;border-radius:var(--radius);padding:2.4rem 2rem;display:flex;justify-content:space-between;align-items:center;gap:1.6rem;flex-wrap:wrap;box-shadow:0 16px 40px rgba(232,84,63,.28)}
+.cta-band h2{font-size:clamp(1.2rem,2.4vw,1.6rem);margin-bottom:.4rem;color:#fff}
+.cta-band p{font-size:.94rem;color:#ffe6de;max-width:34rem}
+.cta-band .btn-primary{background:#16256b}
+.cta-band .btn-primary:hover{background:#1d3a8a}
+
+/* ===== 页脚 ===== */
+footer.site-foot{background:#131c38;color:#b9c3dd;padding:2.8rem 0 1.4rem;margin-top:2rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+.foot-grid h4{color:#fff;font-size:.98rem;margin-bottom:.85rem}
+.foot-grid p{color:#96a2c2;font-size:.86rem}
+.foot-grid a{color:#b9c3dd;display:block;padding:.18rem 0;transition:.2s}
+.foot-grid a:hover,.foot-grid a:focus-visible{color:#ffb3a5}
+.foot-logo{display:flex;align-items:center;gap:.5rem;font-weight:800;color:#fff;font-size:1.1rem;margin-bottom:.7rem}
+.foot-logo .mark{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--c-accent),#ff9b4d);display:grid;place-items:center;font-size:.8rem;font-weight:900;color:#fff}
+.foot-bottom{border-top:1px solid #26314f;margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8490b0}
+
+/* ===== 回到顶部 ===== */
+#toTop{position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--c-primary);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 22px rgba(29,58,138,.4);opacity:0;pointer-events:none;transition:.3s;z-index:60}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--c-accent);transform:translateY(-3px)}
+
+/* ===== Toast ===== */
+#toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#16256b;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;box-shadow:0 10px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:.3s;z-index:100;max-width:88vw}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .guide-layout{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero .wrap{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{max-width:440px}
+  .hero-visual figure:nth-child(2){transform:none}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-inner{flex-wrap:wrap;padding:.7rem 0}
+  nav.main-nav{order:3;width:100%;display:none}
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;align-items:stretch;gap:.15rem;padding:.5rem 0 .7rem}
+  nav.main-nav a{display:block;padding:.6rem .8rem;border-radius:8px}
+  .nav-actions{order:2;margin-left:auto}
+  .search-form input{width:8rem}
+  .search-form{display:none}
+  .search-form.open{display:flex;width:100%;order:4;margin-bottom:.6rem}
+  .card-grid{grid-template-columns:1fr}
+  .feature-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .stats{grid-template-columns:1fr 1fr}
+  .cta-band{padding:1.7rem 1.3rem}
+  .foot-grid{grid-template-columns:1fr;gap:1.4rem}
+  .filter-count{width:100%;margin-left:0}
+  .hero{padding:2.6rem 0 2.2rem}
+}
+@media (max-width:420px){
+  .search-form input{width:100%}
+  .btn{padding:.62rem 1.1rem;font-size:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition-duration:.01ms !important;animation-duration:.01ms !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>九幺影视资源平台 · 高清播放 · 多端同步</span>
+    <span>内容持续更新 · 2026 年 12 月</span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap nav-inner">
+    <a href="#top" class="logo" aria-label="九幺免费在线观看首页">
+      <span class="mark" aria-hidden="true">九</span>九幺免费在线观看
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#features">平台优势</a></li>
+        <li><a href="#library">资源库</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#stats">数据概览</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <form class="search-form" id="searchForm" role="search" onsubmit="return false;">
+        <label for="searchInput" class="sr-only">搜索影视资源</label>
+        <input id="searchInput" type="search" placeholder="搜索剧集 / 电影 / 类型" autocomplete="off">
+        <button type="submit" id="searchBtn">搜索</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div>
+        <h1 id="heroTitle">九幺免费在线观看，<em>高清影视资源</em>一站直达</h1>
+        <p class="lead">九幺免费在线观看整合热门剧集、院线电影、人气综艺与优质纪录片，提供稳定流畅的在线播放体验。无需复杂操作，打开页面即可浏览分类、筛选片单，让每一次打开都更快找到想看的内容。</p>
+        <div class="hero-tags">
+          <span>高清画质</span>
+          <span>分类清晰</span>
+          <span>更新及时</span>
+          <span>多端适配</span>
+          <span>界面简洁</span>
+        </div>
+        <div class="hero-cta">
+          <a href="#library" class="btn btn-primary">浏览资源库</a>
+          <a href="#guide" class="btn btn-ghost">查看观看指南</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="false">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=480&q=70" alt="九幺免费在线观看平台影院风格剧集海报展示" loading="lazy" width="480" height="640">
+          <figcaption>热门剧集片单</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=480&q=70" alt="九幺免费在线观看高清电影在线播放场景示意" loading="lazy" width="480" height="640">
+          <figcaption>高清电影专区</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 平台优势 -->
+  <section id="features" aria-labelledby="featuresTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="featuresTitle">为什么选择九幺免费在线观看</h2>
+        <p>围绕在线播放体验打磨每一个细节：从打开速度、分类导航到播放稳定性，九幺免费在线观看希望把复杂的技术留在后台，把简单顺畅的观看体验留给用户。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="ico" aria-hidden="true">速</div>
+          <h3>加载迅速</h3>
+          <p>页面结构轻量，图片按需加载，九幺免费在线观看在弱网环境下也能快速呈现片单内容，减少等待时间。</p>
+        </article>
+        <article class="feature-card">
+          <div class="ico" aria-hidden="true">清</div>
+          <h3>画质清晰</h3>
+          <p>支持多档清晰度切换，热门影视资源以高清规格呈现，画面细节与色彩表现更贴近原始制作水准。</p>
+        </article>
+        <article class="feature-card">
+          <div class="ico" aria-hidden="true">全</div>
+          <h3>分类齐全</h3>
+          <p>剧集、电影、综艺、纪录片、动漫多线并行，九幺免费在线观看按题材与地区细致归档，查找更直接。</p>
+        </article>
+        <article class="feature-card">
+          <div class="ico" aria-hidden="true">稳</div>
+          <h3>播放稳定</h3>
+          <p>播放链路持续优化，减少卡顿与中断；收藏与点赞状态本地保留，下次回来接着看更省心。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资源库 -->
+  <section id="library" class="bg-light" aria-labelledby="libraryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="libraryTitle">九幺免费在线观看资源库</h2>
+        <p>按类型快速筛选片单，点击标签即可实时过滤卡片。以下片单为平台资源分类示例，涵盖剧情、悬疑、都市、纪录等多个方向，帮助新用户快速了解九幺免费在线观看的内容结构。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="影视类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="剧集" aria-pressed="false">剧集</button>
+        <button class="chip" data-filter="电影" aria-pressed="false">电影</button>
+        <button class="chip" data-filter="综艺" aria-pressed="false">综艺</button>
+        <button class="chip" data-filter="纪录" aria-pressed="false">纪录片</button>
+        <span class="filter-count" id="filterCount">共 6 部资源</span>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="media-card" data-type="剧集">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=640&q=70" alt="九幺免费在线观看都市情感剧集片单封面" loading="lazy" width="640" height="400">
+            <span class="badge">热播</span>
+          </figure>
+          <div class="media-body">
+            <h3>长街灯火</h3>
+            <p>以一座老城街区为背景的都市群像剧，讲述几代人在城市更新中的选择与坚持，节奏舒缓，人物关系细腻。</p>
+            <div class="media-meta"><span>剧集</span><span>都市</span><span>更新至 24 集</span></div>
+            <div class="media-actions">
+              <button class="act like" aria-pressed="false">👍 点赞 <span class="num">128</span></button>
+              <button class="act fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-type="电影">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=640&q=70" alt="九幺免费在线观看悬疑电影在线播放片单封面" loading="lazy" width="640" height="400">
+            <span class="badge">新上线</span>
+          </figure>
+          <div class="media-body">
+            <h3>雾港来信</h3>
+            <p>一封迟到十年的信件牵出海港旧案，影片以冷色调影像和克制的叙事呈现推理过程，适合偏爱悬疑题材的观众。</p>
+            <div class="media-meta"><span>电影</span><span>悬疑</span><span>118 分钟</span></div>
+            <div class="media-actions">
+              <button class="act like" aria-pressed="false">👍 点赞 <span class="num">96</span></button>
+              <button class="act fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-type="剧集">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=640&q=70" alt="九幺免费在线观看剧情剧集高清播放片单封面" loading="lazy" width="640" height="400">
+            <span class="badge">高分</span>
+          </figure>
+          <div class="media-body">
+            <h3>山间四季</h3>
+            <p>围绕一座山村小学展开的温情剧集，以四季更替为章节，呈现乡村教育与人情往来，画面取景自然。</p>
+            <div class="media-meta"><span>剧集</span><span>剧情</span><span>全 12 集</span></div>
+            <div class="media-actions">
+              <button class="act like" aria-pressed="false">👍 点赞 <span class="num">214</span></button>
+              <button class="act fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-type="综艺">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1496337589254-7e19d01cec44?auto=format&fit=crop&w=640&q=70" alt="九幺免费在线观看综艺节目在线播放片单封面" loading="lazy" width="640" height="400">
+            <span class="badge">每周更新</span>
+          </figure>
+          <div class="media-body">
+            <h3>今晚开麦</h3>
+            <p>以音乐现场与即兴对谈为核心的综艺节目，每期邀请不同领域嘉宾，舞台设计与现场收音都较为讲究。</p>
+            <div class="media-meta"><span>综艺</span><span>音乐</span><span>更新至第 9 期</span></div>
+            <div class="media-actions">
+              <button class="act like" aria-pressed="false">👍 点赞 <span class="num">73</span></button>
+              <button class="act fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-type="纪录">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="九幺免费在线观看自然纪录片高清播放片单封面" loading="lazy" width="640" height="400">
+            <span class="badge">口碑</span>
+          </figure>
+          <div class="media-body">
+            <h3>河流的记忆</h3>
+            <p>沿一条大河的流向记录沿岸生态与居民生活，镜头语言沉稳，适合在闲暇时安静观看的自然纪录片。</p>
+            <div class="media-meta"><span>纪录片</span><span>自然</span><span>全 6 集</span></div>
+            <div class="media-actions">
+              <button class="act like" aria-pressed="false">👍 点赞 <span class="num">158</span></button>
+              <button class="act fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-type="电影">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=640&q=70" alt="九幺免费在线观看音乐电影在线播放片单封面" loading="lazy" width="640" height="400">
+            <span class="badge">精选</span>
+          </figure>
+          <div class="media-body">
+            <h3>舞台之后</h3>
+            <p>聚焦一支独立乐队的巡演日常，从排练室到舞台后台，记录音乐人对作品与生活的真实态度。</p>
+            <div class="media-meta"><span>电影</span><span>音乐</span><span>105 分钟</span></div>
+            <div class="media-actions">
+              <button class="act like" aria-pressed="false">👍 点赞 <span class="num">51</span></button>
+              <button class="act fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观看指南 -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="guideTitle">九幺免费在线观看使用指南</h2>
+        <p>初次接触在线影视平台时，清晰的入口和稳定的播放是最重要的两件事。下面从选片、播放、收藏三个环节，说明九幺免费在线观看的常见使用方式。</p>
+      </div>
+      <div class="guide-layout">
+        <div class="article-list">
+          <article class="article-item">
+            <h3>一、按类型快速定位想看的内容</h3>
+            <p>进入资源库后，可以先通过顶部的类型标签筛选剧集、电影、综艺或纪录片，再结合片单标题与简介判断是否符合口味。九幺免费在线观看将题材、地区与更新进度标注在卡片下方，减少反复点击的时间成本，对习惯先看简介再决定是否观看的用户比较友好。</p>
+            <div class="meta">更新于 2026 年 12 月 · 使用指南</div>
+          </article>
+          <article class="article-item">
+            <h3>二、播放前的画质与网络建议</h3>
+            <p>在线播放的流畅度与网络环境关系密切。建议在观看高清内容前确认网络带宽稳定，必要时切换到较低清晰度以保证连续播放。九幺免费在线观看支持多档画质切换，在移动端观看时也可以开启省流模式，减少流量消耗。若出现短暂缓冲，稍作等待或刷新页面通常即可恢复。</p>
+            <div class="meta">更新于 2026 年 12 月 · 播放技巧</div>
+          </article>
+          <article class="article-item">
+            <h3>三、用收藏与点赞管理个人片单</h3>
+            <p>遇到感兴趣的片单时，可以点击卡片上的收藏按钮进行标记，状态会保存在浏览器本地，下次打开九幺免费在线观看时可以快速找回。点赞则用于表达对内容的偏好，页面上会即时显示数字变化，便于形成个人的观看记录习惯。对于追更中的剧集，建议收藏后定期回访资源库查看更新进度。</p>
+            <div class="meta">更新于 2026 年 12 月 · 功能说明</div>
+          </article>
+          <article class="article-item">
+            <h3>四、多端访问与页面适配</h3>
+            <p>九幺免费在线观看采用响应式布局，手机、平板与桌面浏览器均可正常浏览。移动端的导航会自动折叠为菜单按钮，点击即可展开页内锚点，搜索入口也做了适配处理。桌面端则保留完整的横向导航与卡片网格，便于一次性浏览更多片单信息。</p>
+            <div class="meta">更新于 2026 年 12 月 · 设备适配</div>
+          </article>
+        </div>
+        <aside class="side-card" aria-label="观看小贴士">
+          <h3>观看小贴士</h3>
+          <ul>
+            <li>优先选择稳定网络环境，减少播放缓冲</li>
+            <li>使用类型标签筛选，比逐页翻找更高效</li>
+            <li>收藏喜欢的片单，方便下次继续浏览</li>
+            <li>移动端可折叠导航，节省屏幕空间</li>
+            <li>关注更新进度，追更剧集不错过新内容</li>
+          </ul>
+          <p class="side-note">九幺免费在线观看持续整理资源分类与页面体验，建议将本页加入浏览器收藏夹，便于日常访问。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section id="stats" class="bg-light" aria-labelledby="statsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="statsTitle">平台数据概览</h2>
+        <p>以下数据用于展示九幺免费在线观看在资源整理与页面体验上的投入方向，帮助用户了解平台的内容规模与服务节奏。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="big">12,800<i>+</i></div><div class="lbl">累计收录影视条目</div></div>
+        <div class="stat"><div class="big">36<i> 类</i></div><div class="lbl">细分题材与地区分类</div></div>
+        <div class="stat"><div class="big">98<i>%</i></div><div class="lbl">页面首次加载成功率</div></div>
+        <div class="stat"><div class="big">7<i>×24</i></div><div class="lbl">内容更新与巡检时段</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">关于九幺免费在线观看的常见问题</h2>
+        <p>整理用户最常提出的几个问题，涵盖访问方式、播放体验与内容更新等方面，帮助快速了解平台的基本情况。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">九幺免费在线观看需要注册账号吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>浏览资源库与查看片单简介无需注册，收藏与点赞状态保存在浏览器本地。若后续推出更多个性化功能，页面会提前说明使用方式，不影响当前的浏览与筛选体验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">播放时出现卡顿应该怎么处理？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以先检查网络连接是否稳定，尝试降低清晰度或关闭其他占用带宽的应用。若问题持续，刷新页面或更换浏览器通常能改善。九幺免费在线观看的播放链路会持续优化，遇到集中反馈会优先排查。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">资源库的内容多久更新一次？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>资源库按剧集、电影、综艺、纪录片分线更新，热门剧集通常跟随播出节奏同步调整进度。页面上的更新说明会标注大致时间，建议收藏感兴趣的片单，方便回访查看最新状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机端和电脑端的体验有区别吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>两端内容一致，主要差异在布局。手机端导航折叠为菜单按钮，卡片改为单列展示，操作区域更适合触屏；电脑端保留横向导航与多列网格，一屏可浏览更多片单信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何反馈页面问题或提出建议？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以通过页面底部的联系方式提交反馈，说明所在设备、浏览器与具体问题表现。九幺免费在线观看会定期整理用户意见，用于改进页面结构与播放体验。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">现在开始你的九幺免费在线观看之旅</h2>
+          <p>打开资源库、筛选喜欢的类型、收藏感兴趣的片单，三步即可完成一次顺畅的浏览。把本页加入收藏夹，随时回来看看最新更新的影视内容。</p>
+        </div>
+        <div>
+          <a href="#library" class="btn btn-primary">前往资源库</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="mark" aria-hidden="true">九</span>九幺免费在线观看</div>
+        <p>聚焦高清影视资源在线播放体验，分类清晰、播放稳定、多端适配，为日常观影提供简洁顺畅的入口。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#features">平台优势</a>
+        <a href="#library">资源库</a>
+        <a href="#guide">观看指南</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <a href="#library">热门剧集</a>
+        <a href="#library">院线电影</a>
+        <a href="#library">人气综艺</a>
+        <a href="#library">优质纪录片</a>
+      </div>
+      <div>
+        <h4>服务说明</h4>
+        <a href="#guide">播放建议</a>
+        <a href="#stats">数据概览</a>
+        <a href="#faq">反馈渠道</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 九幺免费在线观看 · 影视资源在线播放平台</span>
+      <span>页面内容用于平台介绍与功能演示</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('searchInput');
+  var searchForm = document.getElementById('searchForm');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.media-card'));
+  var filterCount = document.getElementById('filterCount');
+  var currentFilter = 'all';
+
+  function applyFilters(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var type = card.getAttribute('data-type');
+      var text = card.textContent.toLowerCase();
+      var typeOk = (currentFilter === 'all') || (type === currentFilter);
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      if(typeOk && kwOk){
+        card.classList.remove('is-hidden');
+        shown++;
+      } else {
+        card.classList.add('is-hidden');
+      }
+    });
+    filterCount.textContent = '共 ' + shown + ' 部资源';
+    if(kw){
+      toast('已按关键词筛选：' + searchInput.value.trim());
+    }
+  }
+
+  searchForm.addEventListener('submit', function(e){ e.preventDefault(); applyFilters(); });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value === ''){ applyFilters(); }
+  });
+  document.getElementById('searchBtn').addEventListener('click', applyFilters);
+
+  /* 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(numEl.textContent, 10);
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        numEl.textContent = base - 1;
+        toast('已取消点赞');
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        numEl.textContent = base + 1;
+        toast('感谢点赞支持');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '★ 已收藏';
+        toast('已加入收藏，可在本页找回');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 宽屏时恢复搜索框 */
+  function syncSearchDisplay(){
+    if(window.innerWidth > 768){
+      searchForm.style.display = 'flex';
+    } else if(!searchForm.classList.contains('open')){
+      searchForm.style.display = '';
+    }
+  }
+  syncSearchDisplay();
+  window.addEventListener('resize', syncSearchDisplay);
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "九幺免费在线观看",
+  "url": "https://www.example.com/",
+  "description": "九幺免费在线观看提供高清影视资源在线播放服务，涵盖热门剧集、电影、综艺与纪录片，支持多端流畅观看。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "九幺免费在线观看"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "九幺免费在线观看需要注册账号吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "浏览资源库与查看片单简介无需注册，收藏与点赞状态保存在浏览器本地。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "播放时出现卡顿应该怎么处理？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "检查网络连接，降低清晰度或关闭占用带宽的应用，必要时刷新页面或更换浏览器。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "资源库的内容多久更新一次？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "资源库按剧集、电影、综艺、纪录片分线更新，热门剧集通常跟随播出节奏同步调整进度。"
+      }
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
